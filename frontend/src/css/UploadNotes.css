@@ -1,0 +1,30 @@
+.upload-page{max-width:1000px;margin:0 auto;padding:48px 24px 60px}
+.upload-header{text-align:center;margin-bottom:32px}
+.upload-header h1{font-size:2rem;font-weight:800;color:#111827;margin-bottom:6px}
+.upload-header p{color:#6b7280}
+.upload-layout{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start}
+.upload-tips{background:white;border:1px solid #e5e7eb;border-radius:14px;padding:20px;position:sticky;top:88px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.upload-tips h3{font-weight:700;color:#111827;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #e5e7eb;font-size:.95rem}
+.upload-tips ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.upload-tips li{font-size:.83rem;color:#374151}
+.upload-form-card{background:white;border:1px solid #e5e7eb;border-radius:14px;padding:28px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.f-error{background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:11px 14px;border-radius:8px;font-size:.875rem;margin-bottom:16px}
+.f-success{background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a;padding:11px 14px;border-radius:8px;font-size:.875rem;margin-bottom:16px}
+.upload-form{display:flex;flex-direction:column;gap:18px}
+.drop-zone{border:2px dashed #d1d5db;border-radius:12px;padding:30px 20px;text-align:center;cursor:pointer;background:#f9fafb;transition:all .2s}
+.drop-zone:hover,.drop-zone.drag-over{border-color:#4f46e5;background:#eef2ff}
+.drop-zone.file-ok{border-style:solid;border-color:#10b981;background:#f0fdf4}
+.dz-icon{font-size:2.2rem;margin-bottom:8px}
+.dz-text{font-weight:600;color:#111827;margin-bottom:4px}
+.dz-sub{color:#6b7280;font-size:.875rem;margin-bottom:4px}
+.dz-link{color:#4f46e5;font-weight:600;text-decoration:underline}
+.dz-hint{font-size:.75rem;color:#9ca3af}
+.file-prev{display:flex;align-items:center;gap:12px}
+.file-prev span{font-size:1.8rem}
+.fp-name{font-weight:600;font-size:.875rem;color:#111827;word-break:break-word;display:block}
+.fp-size{font-size:.75rem;color:#6b7280;display:block}
+.fp-remove{width:26px;height:26px;border-radius:50%;background:#fee2e2;color:#dc2626;border:none;cursor:pointer;font-size:.75rem;margin-left:auto}
+.upload-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px;background:#4f46e5;color:white;border:none;border-radius:8px;font-size:.95rem;font-weight:700;cursor:pointer;transition:background .2s;box-shadow:0 4px 12px rgba(79,70,229,.3)}
+.upload-btn:hover:not(:disabled){background:#3730a3}
+.upload-btn:disabled{opacity:.7;cursor:not-allowed}
+@media(max-width:768px){.upload-layout{grid-template-columns:1fr}.upload-tips{position:static}}

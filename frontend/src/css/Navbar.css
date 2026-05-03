@@ -1,0 +1,40 @@
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid #e5e7eb;height:68px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.navbar-container{max-width:1200px;margin:0 auto;padding:0 24px;height:100%;display:flex;align-items:center;justify-content:space-between}
+.navbar-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-text{font-family:var(--font-display);font-size:1.35rem;font-weight:800;color:#111827;letter-spacing:-.5px}
+.logo-accent{color:#4f46e5}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none}
+.nav-link{padding:7px 12px;border-radius:8px;font-weight:500;font-size:.875rem;color:#374151;transition:all .2s;display:block}
+.nav-link:hover,.nav-link.active{color:#4f46e5;background:#eef2ff}
+.nav-link.active{font-weight:600}
+.nav-btn{padding:8px 18px;background:#4f46e5;color:white;border-radius:8px;font-weight:600;font-size:.875rem;transition:all .2s;display:inline-block;box-shadow:0 2px 8px rgba(79,70,229,.3)}
+.nav-btn:hover{background:#3730a3;transform:translateY(-1px)}
+
+/* 🔔 Bell */
+.nav-bell{position:relative;padding:7px 10px;border-radius:8px;font-size:1.1rem;display:flex;align-items:center;color:#374151;transition:background .2s}
+.nav-bell:hover{background:#eef2ff}
+.nav-bell-badge{position:absolute;top:2px;right:2px;background:#ef4444;color:white;font-size:.6rem;font-weight:800;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid white}
+
+/* 👤 Profile button */
+.nav-profile-btn{display:flex;align-items:center;gap:7px;padding:5px 12px 5px 5px;border-radius:20px;background:#f3f4f6;border:1px solid #e5e7eb;transition:all .2s;text-decoration:none}
+.nav-profile-btn:hover{background:#eef2ff;border-color:#c7d2fe}
+.nav-avatar{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#818cf8);color:white;font-size:.78rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.nav-uname{font-size:.82rem;font-weight:600;color:#374151}
+
+.nav-logout-btn{padding:7px 14px;background:#fee2e2;color:#dc2626;border:none;border-radius:8px;font-size:.8rem;font-weight:600;cursor:pointer;transition:background .2s}
+.nav-logout-btn:hover{background:#dc2626;color:white}
+
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.bar{width:24px;height:2px;background:#111827;border-radius:2px;display:block}
+
+@media(max-width:900px){
+  .hamburger{display:flex}
+  .nav-links{position:fixed;top:68px;left:0;right:0;background:white;flex-direction:column;padding:12px 24px 20px;gap:4px;border-bottom:1px solid #e5e7eb;box-shadow:0 8px 24px rgba(0,0,0,.1);transform:translateY(-110%);opacity:0;pointer-events:none;transition:all .3s ease}
+  .nav-links.nav-open{transform:translateY(0);opacity:1;pointer-events:all}
+  .nav-links li{width:100%}
+  .nav-link,.nav-btn{display:block;width:100%;padding:11px 14px;text-align:center}
+  .nav-btn{margin-top:6px}
+  .nav-bell{justify-content:center;width:100%;padding:11px}
+  .nav-profile-btn{justify-content:center;width:100%;border-radius:10px}
+  .nav-logout-btn{width:100%;text-align:center;padding:10px}
+}

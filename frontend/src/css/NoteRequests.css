@@ -1,0 +1,139 @@
+.req-page{max-width:900px;margin:0 auto;padding:48px 24px 60px}
+
+/* Header */
+.req-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:24px;gap:16px;flex-wrap:wrap}
+.req-header h1{font-size:2rem;font-weight:800;color:#111827;margin-bottom:4px}
+.req-header p{color:#6b7280}
+.btn-post{padding:11px 22px;background:#4f46e5;color:white;border:none;border-radius:10px;font-weight:700;font-size:.9rem;cursor:pointer;white-space:nowrap;transition:background .2s;box-shadow:0 4px 12px rgba(79,70,229,.3)}
+.btn-post:hover{background:#3730a3}
+.btn-post-login{padding:11px 22px;background:#f3f4f6;color:#374151;border:2px solid #e5e7eb;border-radius:10px;font-weight:700;font-size:.9rem;cursor:pointer;white-space:nowrap;transition:all .2s}
+.btn-post-login:hover{background:#e5e7eb}
+
+/* Alert */
+.req-alert{padding:12px 16px;border-radius:10px;margin-bottom:20px;font-size:.875rem}
+.req-alert.success{background:#f0fdf4;border:1px solid #bbf7d0;color:#16a34a}
+.req-alert.error{background:#fef2f2;border:1px solid #fecaca;color:#dc2626}
+
+/* Form Card */
+.req-form-card{background:white;border:1px solid #e5e7eb;border-radius:16px;padding:24px;margin-bottom:24px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.req-form-card h3{font-weight:700;color:#111827;margin-bottom:16px;font-size:1rem}
+.req-form{display:flex;flex-direction:column;gap:16px}
+.req-star{color:#ef4444}
+.hint-text{font-size:.78rem;color:#9ca3af;font-weight:400}
+.char-count{font-size:.75rem;color:#9ca3af;text-align:right;display:block;margin-top:4px}
+.req-submit-btn{padding:12px 24px;background:#4f46e5;color:white;border:none;border-radius:8px;font-weight:700;font-size:.95rem;cursor:pointer;transition:background .2s;align-self:flex-start}
+.req-submit-btn:hover:not(:disabled){background:#3730a3}
+.req-submit-btn:disabled{opacity:.7;cursor:not-allowed}
+
+/* Stats bar */
+.req-stats-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:10px}
+.req-total{font-size:.9rem;font-weight:600;color:#374151}
+.req-filter-select{padding:8px 14px;border:2px solid #e5e7eb;border-radius:8px;font-size:.875rem;color:#374151;background:white;cursor:pointer;outline:none;transition:border-color .2s}
+.req-filter-select:focus{border-color:#4f46e5}
+
+/* Request Cards */
+.req-list{display:flex;flex-direction:column;gap:14px}
+
+.req-card{
+  background:white;
+  border:1px solid #e5e7eb;
+  border-left:4px solid #4f46e5;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 2px 8px rgba(0,0,0,.04);
+  transition:box-shadow .2s;
+}
+.req-card:hover{box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.req-card-expanded{box-shadow:0 8px 28px rgba(0,0,0,.1)}
+
+/* Top section — always visible, clickable */
+.rc-top{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  padding:18px 20px;cursor:pointer;gap:12px;
+}
+.rc-top:hover{background:#fafafa}
+.rc-top-left{flex:1}
+.rc-top-right{flex-shrink:0;padding-top:4px}
+
+/* Badges */
+.rc-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.rc-dept-badge{font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:20px}
+.rc-sem-badge{background:#f3f4f6;color:#374151;font-size:.72rem;font-weight:600;padding:3px 10px;border-radius:20px}
+
+.rc-subject{font-size:1rem;font-weight:700;color:#111827;margin-bottom:6px}
+.rc-meta{display:flex;gap:14px;font-size:.76rem;color:#9ca3af;flex-wrap:wrap}
+
+/* Short description preview shown when collapsed */
+.rc-desc-preview{
+  margin-top:8px;font-size:.82rem;color:#6b7280;
+  line-height:1.5;font-style:italic;
+}
+
+/* Expand/collapse button */
+.rc-expand-btn{
+  font-size:.78rem;font-weight:600;color:#4f46e5;
+  background:#eef2ff;padding:5px 12px;border-radius:20px;
+  white-space:nowrap;
+}
+
+/* Expanded body */
+.rc-expanded-body{
+  border-top:1px solid #f3f4f6;
+  padding:20px;
+  background:#fafafa;
+  display:flex;flex-direction:column;gap:18px;
+}
+
+/* Description section */
+.rc-desc-section h4{font-size:.875rem;font-weight:700;color:#111827;margin-bottom:10px}
+.rc-full-desc{
+  font-size:.9rem;color:#374151;line-height:1.7;
+  background:white;border:1px solid #e5e7eb;
+  border-radius:10px;padding:14px 16px;
+  white-space:pre-wrap;
+}
+.rc-no-desc{font-size:.875rem;color:#9ca3af;font-style:italic}
+
+/* Actions */
+.rc-actions{display:flex;flex-direction:column;gap:10px}
+.rc-help-text{font-size:.82rem;color:#6b7280;line-height:1.5}
+.rc-help-text strong{color:#374151}
+
+.rc-fulfill-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 22px;
+  background:#f0fdf4;color:#16a34a;
+  border:2px solid #bbf7d0;border-radius:10px;
+  font-weight:700;font-size:.9rem;cursor:pointer;
+  transition:all .2s;align-self:flex-start;
+}
+.rc-fulfill-btn:hover{background:#16a34a;color:white;border-color:#16a34a}
+
+.rc-login-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 22px;
+  background:#eef2ff;color:#4f46e5;
+  border:2px solid #c7d2fe;border-radius:10px;
+  font-weight:700;font-size:.9rem;cursor:pointer;
+  transition:all .2s;align-self:flex-start;
+}
+.rc-login-btn:hover{background:#4f46e5;color:white;border-color:#4f46e5}
+
+/* Loading */
+.req-loading{display:flex;flex-direction:column;align-items:center;padding:60px;gap:14px;color:#6b7280}
+.req-spin{width:32px;height:32px;border:3px solid #e5e7eb;border-top-color:#4f46e5;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Shared form styles */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-group label{font-size:.875rem;font-weight:600;color:#111827}
+.form-input{padding:11px 13px;border:2px solid #e5e7eb;border-radius:8px;font-size:.9rem;color:#111827;background:white;outline:none;transition:border-color .2s;font-family:inherit}
+.form-input:focus{border-color:#4f46e5}
+
+@media(max-width:600px){
+  .req-card .rc-top{flex-direction:column}
+  .rc-top-right{align-self:flex-end}
+  .form-row{grid-template-columns:1fr}
+  .rc-fulfill-btn,.rc-login-btn{width:100%;justify-content:center}
+}

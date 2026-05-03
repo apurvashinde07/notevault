@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --primary:      #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-light:#818cf8;
+  --primary-bg:   #eef2ff;
+  --success:      #10b981;
+  --danger:       #ef4444;
+  --warning:      #f59e0b;
+  --text-dark:    #111827;
+  --text-body:    #374151;
+  --text-muted:   #6b7280;
+  --text-light:   #9ca3af;
+  --border:       #e5e7eb;
+  --bg-light:     #f9fafb;
+  --bg-gray:      #f3f4f6;
+  --radius:       12px;
+  --radius-sm:    8px;
+  --shadow:       0 4px 16px rgba(0,0,0,.08);
+  --shadow-sm:    0 2px 8px rgba(0,0,0,.05);
+  --shadow-lg:    0 10px 40px rgba(0,0,0,.12);
+  --nav-height:   68px;
+  --font-display: 'Sora', sans-serif;
+  --font-body:    'Inter', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg-light);
+  color: var(--text-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: inherit; border: none; outline: none; }
+input, textarea, select { font-family: inherit; }
+
+.app-wrapper   { min-height: 100vh; display: flex; flex-direction: column; }
+.main-content  { flex: 1; padding-top: var(--nav-height); }
+
+.footer {
+  background: #111827; color: var(--text-light);
+  text-align: center; padding: 20px;
+  font-size: .875rem; opacity: .8;
+}
+
+/* Shared grid */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+/* Skeleton */
+.skeleton-card {
+  height: 270px; border-radius: var(--radius);
+  background: linear-gradient(90deg,#f0f0f0 25%,#e0e0e0 50%,#f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { 0%{background-position:-200% 0}100%{background-position:200% 0} }
+
+/* Empty state */
+.empty-state { text-align: center; padding: 80px 20px; }
+.empty-ico   { font-size: 3.5rem; margin-bottom: 14px; }
+.empty-state h3 { font-size: 1.2rem; color: var(--text-dark); margin-bottom: 6px; }
+.empty-state p  { color: var(--text-muted); }
+
+/* Spinner */
+.btn-spinner {
+  width: 16px; height: 16px;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: white; border-radius: 50%;
+  display: inline-block;
+  animation: spin .7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Shared form styles */
+.form-group          { display: flex; flex-direction: column; gap: 6px; }
+.form-group label    { font-size: .875rem; font-weight: 600; color: var(--text-dark); }
+.form-input {
+  padding: 11px 13px; border: 2px solid var(--border);
+  border-radius: var(--radius-sm); font-size: .9rem;
+  color: var(--text-dark); background: var(--bg-light);
+  outline: none; transition: border-color .2s;
+}
+.form-input:focus    { border-color: var(--primary); background: white; }
+.form-input::placeholder { color: var(--text-light); }
+.form-textarea       { resize: vertical; min-height: 80px; }
+.form-row            { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.req                 { color: var(--danger); }
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--primary); color: white;
+  padding: 13px 26px; border-radius: var(--radius);
+  font-weight: 600; font-size: .95rem;
+  transition: all .2s;
+  box-shadow: 0 4px 12px rgba(79,70,229,.3);
+}
+.btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: white; color: var(--primary);
+  padding: 13px 26px; border-radius: var(--radius);
+  font-weight: 600; font-size: .95rem;
+  border: 2px solid var(--primary); transition: all .2s;
+}
+.btn-secondary:hover { background: var(--primary-bg); transform: translateY(-1px); }
+
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--primary-light); border-radius: 10px; }
+
+@media (max-width: 600px) {
+  .notes-grid { grid-template-columns: 1fr; }
+  .form-row   { grid-template-columns: 1fr; }
+}
