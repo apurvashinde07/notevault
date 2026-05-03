@@ -1,5 +1,5 @@
 # 📚 NoteVault v2.0 — Complete MERN Project
-### Final Year Project with ALL Features Included
+### 2nd Year Project with ALL Features Included
 
 ---
 
